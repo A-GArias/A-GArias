@@ -4,23 +4,24 @@
 
 Técnico de Soporte IT N1
 
-Cuento con más de 15 años de experiencia en el sector tecnológico y desarrollo web, y actualmente estoy enfocado al Soporte IT, redes y administración de sistemas.
+Tras 15 años de experiencia en el sector tecnológico, he enfocado mi trayectoria hacia el perfil de Técnico de Soporte IT y Administración de Sistemas - N1 (Windows). Dispongo de experiencia en resolución de incidencias bajo SLA y metodologías ágiles, gestión de accesos corporativos y soporte técnico al usuario.
 
 Durante este último año me he volcado en certificar y consolidar esta base técnica:
 
 <p>
-  ▪ Cisco CCST Networking (Certificado oficial Certiport)<br>
-  ▪ Cisco CCST IT Support (Cisco Networking Academy)<br>
-  ▪ Microsoft Applied Skills: Administración de Active Directory Domain Services (AD DS).<br>
-  ▪ Introducción a Linux.<br>
-  ▪ Formación práctica en virtualización (VirtualBox)<br>
-  ▪ Jira Service Management with AI Fundamentals (Ticketing)
+  ▪ Microsoft Applied Skills: Active Directory Domain Services (AD DS) y Entra ID.
+  ▪ Cisco CCST Networking (Certificado oficial Certiport).
+  ▪ Cisco CCST IT Support (Cisco Networking Academy).
+  ▪ Jira Service Management with AI Fundamentals - JSM (Atlassian).
+  ▪ Cisco - NDG Linux Unhatched - Fundamentos de Linux y Línea de Comandos (CLI).
+  ▪ Redes: Diagnóstico de conectividad de red (ping, tracert, ipconfig), análisis de captura de paquetes (Wireshark), comandos básicos de Cisco IOS (show) y resolución de incidencias en entornos   LAN/WLAN.
+  ▪ Gestión y Soporte: Ticketing (JSM), troubleshooting, soporte remoto (TeamViewer) y virtualización (VirtualBox).
 </p>
 
 
 ## Objetivos
 
-Busco la oportunidad de empezar a trabajar en soporte técnico, donde pueda poner en práctica lo que sé y seguir aprendiendo. Me motiva mucho la idea de crecer en este sector y evolucionar con el tiempo hacia roles de gestión y administración de sistemas.
+Busco la oportunidad de trabajar en soporte técnico, donde pueda poner en práctica lo que sé y seguir aprendiendo. Me motiva mucho la idea de crecer en este sector y evolucionar en el rol de gestión y administración de sistemas.
 
 
 ## Habilidades y Conocimientos
@@ -29,6 +30,8 @@ Busco la oportunidad de empezar a trabajar en soporte técnico, donde pueda pone
 
 * **Windows Server**
   <br><sub style="font-size: inherit;">Administración de Active Directory Domain Services (AD DS)</sub><br><br>
+* **Entra ID**
+<br><sub style="font-size: inherit;">Administración de Microsoft Entra ID</sub><br><br>
 * **Linux**
   <br><sub style="font-size: inherit;">Fundamentos del sistema y manejo de línea de comandos (CLI)</sub><br><br>
 * **Entornos de Escritorio**
