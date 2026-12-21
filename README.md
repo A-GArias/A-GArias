@@ -10,17 +10,11 @@ Durante este último año me he volcado en certificar y consolidar esta base té
 
 <p>
   ▪ Microsoft Applied Skills: Active Directory Domain Services (AD DS) y Entra ID.
-  
-  ▪ Cisco CCST Networking (Certificado oficial Certiport).
-  
-  ▪ Cisco CCST IT Support (Cisco Networking Academy).
-  
-  ▪ Jira Service Management with AI Fundamentals - JSM (Atlassian).
-  
-  ▪ Cisco - NDG Linux Unhatched - Fundamentos de Linux y Línea de Comandos (CLI).
-  
+  ▪ Cisco CCST Networking (Certificado oficial Certiport).  
+  ▪ Cisco CCST IT Support (Cisco Networking Academy).  
+  ▪ Jira Service Management with AI Fundamentals - JSM (Atlassian).  
+  ▪ Cisco - NDG Linux Unhatched - Fundamentos de Linux y Línea de Comandos (CLI). 
   ▪ Redes: Diagnóstico de conectividad de red (ping, tracert, ipconfig), análisis de captura de paquetes (Wireshark), comandos básicos de Cisco IOS (show) y resolución de incidencias en entornos   LAN/WLAN.
-  
   ▪ Gestión y Soporte: Ticketing (JSM), troubleshooting, soporte remoto (TeamViewer) y virtualización (VirtualBox).
 </p>
 
